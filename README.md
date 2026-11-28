@@ -1,7 +1,5 @@
 [day-02-gtm-datalayer-ga4-git.md](https://github.com/user-attachments/files/35532850/day-02-gtm-datalayer-ga4-git.md)
 
-[Uploading day-02-g# Day 2 — Tags, Triggers, Variables, dataLayer Events, Debugging, and Git
-
 > **Goal of Day 2:** By tonight you should be able to (1) explain how GTM decides *when* to fire something, (2) push your own events into the dataLayer, (3) send them to GA4 through GTM, (4) prove it works using Preview mode and DebugView, and (5) save all your notes in a Git repo.
 >
 > **Prerequisite (Day 1):** You already met GTM, the dataLayer, GA4 events/parameters, and browser-side vs server-side. Day 2 is where you actually *build*.
