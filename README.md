@@ -1,5 +1,4 @@
-[day-02-gtm-datalayer-ga4-git.md](https://github.com/user-attachments/files/35532850/day-02-gtm-datalayer-ga4-git.md)# TheMarketingEngineer
-This repo is for document my learning journey. 1 note everyday
+[day-02-gtm-datalayer-ga4-git.md](https://github.com/user-attachments/files/35532850/day-02-gtm-datalayer-ga4-git.md)
 
 [Uploading day-02-g# Day 2 — Tags, Triggers, Variables, dataLayer Events, Debugging, and Git
 
